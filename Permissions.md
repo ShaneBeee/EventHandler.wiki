@@ -1,0 +1,14 @@
+- **eventhandler.admin** - Permission to use the /eh <about/reload> commands
+- **eventhandler.bypass.*** - Bypass all cancelled PLAYER events
+- **eventhandler.bypass.breed** - Bypasses the cancelled player breed event
+- **eventhandler.bypass.bucketfill** - Bypasses the cancelled player bucket fill event
+- **eventhandler.bypass.bucketempty** - Bypasses the cancelled player bucket empty event
+- **eventhandler.bypass.creativeinvdrop** - Bypasses the cancelled player creative inventory drop event
+- **eventhandler.bypass.dropitem** - Bypasses the cancelled player drop item event
+- **eventhandler.bypass.enterbedevent** - Bypasses the cancelled player enter bed event
+- **eventhandler.bypass.jump - Bypasses** the cancelled player jump event
+- **eventhandler.bypass.tabcomplete** - Bypasses the cancelled tab complete event
+- **eventhandler.bypass.tame** - Bypasses the cancelled player tame event
+- **eventhandler.bypass.throwneggspawnchicken** - Bypasses the cancelled player thrown egg spawn chicken event
+- **eventhandler.bypass.tramplecrops** - Bypasses the cancelled player trample crop event
+- **eventhandler.bypass.trampleeggs** - Bypasses the cancelled player trample turtle egg event
